@@ -1,0 +1,15 @@
+{
+  "name": "your-portion-notification-sender",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.56.1",
+    "dotenv": "^17.2.1",
+    "firebase-admin": "^13.4.0"
+  }
+}
